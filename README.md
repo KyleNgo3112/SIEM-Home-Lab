@@ -31,6 +31,23 @@ MITRE ATT&CK and validated detection coverage.
 - Endpoint VM: Windows 11 ARM — 8GB RAM, 80GB storage
 - Network: UTM Shared Network (NAT) — 192.168.x.0/24
 
+## Quick summary
+- **3/3 techniques detected (100%)**
+- Full Wazuh stack deployed (Manager + Indexer + Dashboard)
+- 3 incident reports documented with MITRE ATT&CK mapping
+
+## What's in the report
+| Section | Content |
+|---------|---------|
+| Lab Architecture | VM setup, tools, network config |
+| Setup Steps | Wazuh + Atomic Red Team installation |
+| Test 1 — T1082 | System Information Discovery |
+| Test 2 — T1033 | User/Owner Discovery |
+| Test 3 — T1136.001 | Create Local Account (Persistence) |
+| Incident Reports | INC-2026-001, 002, 003 |
+| Wazuh Dashboard | Full stack evidence screenshots |
+| Detection Coverage | 3/3 matrix + lessons learned |
+
 ## Incidents Documented
 - INC-2026-001 — Suspicious Process Activity (T1082)
 - INC-2026-002 — Suspicious User Discovery Activity (T1033)
